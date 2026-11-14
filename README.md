@@ -30,7 +30,7 @@ Fruit-Recognition-System/
    ```
    .venv\Scripts\activate
    ```
-4. Install dependencies (added once versions are finalized):
+4. Install dependencies:
    ```
    pip install -r requirements.txt
    ```
