@@ -9,12 +9,12 @@ LABELS_PATH = MODELS_DIR / "labels.json"
 DEFAULT_CLASS_NAMES = ["apple", "banana", "grape", "orange", "strawberry"]
 
 IMG_SIZE = (100, 100)       # (width, height) used in training
-RESCALE = True              # True: divide pixels by 255 here. False if the model has a Rescaling layer
+RESCALE = False              # True: divide pixels by 255 here. False if the model has a Rescaling layer
 
 # File names without extension. Both .keras and .h5 are searched in models/
 MODEL_NAMES = {
     "ANN": "ann",
-    "CNN": "cnn",
+    "CNN": "cnn_strong_aug",
     "CNN_BN": "cnn_bn",
 }
 BEST_MODEL = "CNN"
