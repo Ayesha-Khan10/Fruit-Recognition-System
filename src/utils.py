@@ -4,6 +4,7 @@ FRUIT_EMOJI = {
     "watermelon": "🍉", "lemon": "🍋", "cherry": "🍒", "peach": "🍑",
     "pear": "🍐", "kiwi": "🥝", "coconut": "🥥", "tomato": "🍅",
     "blueberry": "🫐", "avocado": "🥑",
+    "date": "🌴", "guava": "🍈", "pomegranate": "🍎", "sapodilla": "🥝",
 }
 
 

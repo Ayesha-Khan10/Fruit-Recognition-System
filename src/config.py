@@ -13,8 +13,8 @@ RESCALE = False              # True: divide pixels by 255 here. False if the mod
 
 # File names without extension. Both .keras and .h5 are searched in models/
 MODEL_NAMES = {
-    "ANN": "ann",
-    "CNN": "cnn_strong_aug",
+    "ANN": "ann_set3_long",
+    "CNN": "cnn_set3_128",
     "CNN_BN": "cnn_bn",
 }
 BEST_MODEL = "CNN"
